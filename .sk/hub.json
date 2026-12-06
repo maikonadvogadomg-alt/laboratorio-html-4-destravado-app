@@ -1,0 +1,24 @@
+{
+  "titulo": "laboratorio-html (4)-destravado",
+  "arquivo": "hub.html",
+  "itens": [
+    {
+      "path": "ferramentas/laboratorio-visual.html",
+      "nome": "🎯 Tocar e mudar",
+      "desc": "",
+      "on": false,
+      "icone": "ferramentas/icons/icon-192.png"
+    },
+    {
+      "path": "index.html",
+      "nome": "🧪 Laboratório HTML",
+      "desc": "",
+      "on": true,
+      "icone": "icons/icon.svg"
+    }
+  ],
+  "sub": "",
+  "logo": "",
+  "tema": "claro",
+  "links": []
+}
